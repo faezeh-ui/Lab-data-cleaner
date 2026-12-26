@@ -1,0 +1,7 @@
+input rows: 62
+duplicates: 2
+missing/unreadable: 3
+out of range: 2
+clean rows: 55
+mean heat duty: 6.02 kW
+std heat duty: 0.36 kW
